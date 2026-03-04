@@ -1,0 +1,10 @@
+body {
+  background-color: #0f172a !important;
+
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.08) 1px,
+    transparent 1px
+  ) !important;
+
+  background-size: 22px 22px !important;
+}
